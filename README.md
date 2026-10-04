@@ -63,16 +63,29 @@ go-choose-license
 
 ### Building From Source
 Want to build the package from source? We have a solution! You can follow the commands below to build the package from source. 
+
+We also have a new way to verify that you have everything you need to build this package from source you can use `devcheck`.
+`devcheck` is a small Ruby Gem that you can use to verify that you have everything you need to build a package from source exactly as the maintainer intended.
+Make sure you have Ruby installed and then run the following command to install `devcheck`:
+```bash
+gem install devcheck
+```
+You can find out more information in the `devcheck` repository [here](https://github.com/Bloomy52/devcheck).
+
 1. Clone the GitHub Repository & cd into the directory
 ```bash
 git clone https://github.com/Bloomy52/go-choose-license.git
 cd go-choose-license
 ```
-2. Use `go build` to compile the app
+2. Run `devcheck` to verify that you have everything you need to build the package from source
+```bash
+devcheck
+```
+3.Use `go build` to compile the app
 ```bash
 go build -o go-choose-license .
 ```
-3. Run the app
+4.Run the app
 ```bash
 ./go-choose-license
 ```
