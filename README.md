@@ -28,7 +28,7 @@ You can run them by unzipping the executable and running it in the terminal in t
 ./go-choose-license
 ```
 > [!WARNING]
-> macOS Users will need to use the following sequence in order to open the binary since I don't pay for the Apple Developer Certificate and Gatekeeper doesn't like that.
+> macOS Users will need to use the following command in order to open the binary since I don't pay for the Apple Developer Certificate and Gatekeeper doesn't like that.
 > ```bash
 > xattr -d com.apple.quarantine ./go-choose-license
 > ```
